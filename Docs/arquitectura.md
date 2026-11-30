@@ -21,7 +21,7 @@ El navegador solicita las páginas al servidor Flask. Flask valida los formulari
 
 ## Datos iniciales
 
-Se usa el API público de Wikipedia en español para cargar cinco temas iniciales. El contenido abierto permite presentar datos reales sin escribir manualmente el material académico. Cada referencia conserva el enlace a la fuente.
+Se usa el API público de Wikipedia en español para cargar 30 temas iniciales y documentación oficial abierta para tecnologías concretas. El contenido permite presentar datos reales sin escribir manualmente el material académico. Cada referencia conserva el enlace a la fuente.
 
 ## Persistencia
 

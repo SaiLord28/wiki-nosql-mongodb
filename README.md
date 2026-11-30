@@ -50,4 +50,4 @@ Mientras Docker Desktop esté activo, la aplicación queda disponible en:
 
 ## Datos
 
-Los cinco artículos iniciales pueden cargarse desde Wikipedia en español mediante `scripts/seed_from_wikipedia.py`. Esta fuente es abierta y enlaza la página original en cada referencia.
+Los 30 artículos iniciales pueden cargarse desde Wikipedia en español y documentación oficial abierta mediante `scripts/seed_from_wikipedia.py`. Cuando existe, cada artículo incluye un enlace a la documentación oficial del proyecto.
