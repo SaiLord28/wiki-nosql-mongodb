@@ -1,7 +1,10 @@
 {% extends "base.html" %}
 {% block title %}{{ 'Editar' if articulo else 'Nuevo' }} artículo · Wiki NoSQL{% endblock %}
 {% block content %}
-<a class="back-link" href="{{ url_for('index') }}">← Volver al catálogo</a>
+<a class="back-link" href="{{ url_for('index') }}">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>
+  Volver al catálogo
+</a>
 
 <section class="form-page">
   <header class="form-header">
