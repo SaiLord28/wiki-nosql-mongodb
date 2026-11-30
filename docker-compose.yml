@@ -1,0 +1,23 @@
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  web:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    environment:
+      MONGO_URI: mongodb://mongo:27017
+      MONGO_DB: wiki_nosql
+      SECRET_KEY: cambiar-esta-clave-en-produccion
+    depends_on:
+      - mongo
+
+volumes:
+  mongo_data:
