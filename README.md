@@ -12,7 +12,11 @@ Aplicación web académica desarrollada con Flask y MongoDB para consultar y ges
 
 ## Contenido de la entrega
 
-- [Documentos de entrega](./Docs/README.md), con los cuatro PDF y sus versiones editables.
+- Documentos de entrega en PDF
+  - [Requerimientos](./Docs/requerimientos.pdf)
+  - [Manual de usuario ilustrado](./Docs/manual-de-usuario.pdf)
+  - [Funcionalidad](./Docs/funcionalidad.pdf)
+  - [Diseño de bases de datos y software](./Docs/diseno-de-bases-de-datos-y-software.pdf)
 - `app.py`, `templates/` y `static/` contienen el servidor y la interfaz.
 - `scripts/` contiene los cargadores y los datos de la Biblioteca. `tests/` contiene las pruebas automatizadas.
 
