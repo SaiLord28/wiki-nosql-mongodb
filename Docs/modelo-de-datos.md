@@ -2,7 +2,7 @@
 
 ## Decisión principal
 
-Se utiliza una sola colección de MongoDB llamada `articulos`. Las secciones y las referencias son arreglos embebidos dentro de cada artículo.
+Las fichas se guardan en la colección `articulos`. Las secciones y las referencias son arreglos embebidos dentro de cada artículo. La Biblioteca utiliza la colección `publicaciones`. [Diseño de bases de datos y software](./diseno-de-bases-de-datos-y-software.md)
 
 Esta decisión permite recuperar el contenido completo de un artículo con una consulta y evita operaciones JOIN entre varias colecciones.
 
@@ -38,4 +38,4 @@ Esta decisión permite recuperar el contenido completo de un artículo con una c
 
 ## Índices
 
-Se crean índices ascendentes sobre `titulo` y `categoria`. Mejoran las búsquedas por nombre y el filtro por categoría.
+El cargador crea índices ascendentes sobre `titulo` y `categoria`. El índice de categoría sirve para el filtro por coincidencia exacta. La búsqueda de texto parcial usa expresiones regulares.

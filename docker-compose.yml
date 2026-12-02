@@ -2,6 +2,11 @@ services:
   mongo:
     image: mongo:7
     restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
     ports:
       - "27017:27017"
     volumes:
@@ -10,6 +15,7 @@ services:
   web:
     build: .
     restart: unless-stopped
+    command: ["sh", "-c", "python scripts/seed_publicaciones.py && exec python app.py"]
     ports:
       - "5000:5000"
     environment:
@@ -17,7 +23,8 @@ services:
       MONGO_DB: wiki_nosql
       SECRET_KEY: cambiar-esta-clave-en-produccion
     depends_on:
-      - mongo
+      mongo:
+        condition: service_healthy
 
 volumes:
   mongo_data:

@@ -31,16 +31,23 @@
   <div class="article-content">
     {% for seccion in articulo.secciones %}
       <section class="content-section">
-        <h2>{{ loop.index }}. {{ seccion.titulo }}</h2>
+        <h2>{{ seccion.titulo }}</h2>
         <p>{{ seccion.contenido }}</p>
       </section>
     {% endfor %}
+
+    {% if publicaciones %}
+      <section class="content-section">
+        <h2>Publicaciones relacionadas en PDF</h2>
+        {% include "_publicaciones.html" %}
+      </section>
+    {% endif %}
 
     <section class="references">
       <h2>Referencias</h2>
       <ol>
         {% for referencia in articulo.referencias %}
-          <li>{{ referencia }}</li>
+          <li>{% if referencia.startswith(('https://', 'http://')) %}<a href="{{ referencia }}">{{ referencia }}</a>{% else %}{{ referencia }}{% endif %}</li>
         {% endfor %}
       </ol>
     </section>

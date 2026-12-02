@@ -8,8 +8,7 @@
 
 <section class="form-page">
   <header class="form-header">
-    <p class="eyebrow">{{ 'EDICIÓN' if articulo else 'NUEVO CONTENIDO' }}</p>
-    <h1>{{ 'Editar artículo' if articulo else 'Crear artículo' }}</h1>
+    <h1>{{ 'Editar ficha' if articulo else 'Crear ficha' }}</h1>
   </header>
 
   <form class="article-form" method="post" action="{{ action }}">
@@ -65,7 +64,7 @@
 
     <div class="form-actions">
       <a class="button button-secondary" href="{{ url_for('index') }}">Cancelar</a>
-      <button class="button button-primary" type="submit">{{ 'Guardar cambios' if articulo else 'Crear artículo' }}</button>
+      <button class="button button-primary" type="submit">{{ 'Guardar cambios' if articulo else 'Crear ficha' }}</button>
     </div>
   </form>
 </section>

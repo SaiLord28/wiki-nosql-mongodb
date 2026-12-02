@@ -1,0 +1,14 @@
+<div class="publicaciones">
+  {% for publicacion in publicaciones %}
+    <article class="publicacion">
+      <p class="article-meta">{{ publicacion.tipo }} · {{ publicacion.anio }} · {{ publicacion.fuente }}{% if publicacion.idioma %} · {{ publicacion.idioma }}{% endif %}</p>
+      <h3>{{ publicacion.titulo }}</h3>
+      <p>{{ publicacion.autores | join(', ') }}</p>
+      <p>{{ publicacion.resumen }}</p>
+      <div class="publicacion-enlaces">
+        <a class="button button-primary button-small" href="{{ publicacion.pdf_url }}" target="_blank" rel="noopener">Leer PDF</a>
+        <a class="button button-secondary button-small" href="{{ publicacion.fuente_url }}" target="_blank" rel="noopener">Ver fuente</a>
+      </div>
+    </article>
+  {% endfor %}
+</div>

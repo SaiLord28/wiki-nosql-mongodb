@@ -1,22 +1,26 @@
 {% extends "base.html" %}
 {% block title %}Catálogo · Wiki NoSQL{% endblock %}
 {% block content %}
-<section class="hero">
-  <div>
-    <p class="eyebrow">BASES DE DATOS NO SQL</p>
-    <h1>Conocimiento técnico,<br><span>bien conectado.</span></h1>
+<header class="hero">
+  <div class="hero-main">
+    <p class="eyebrow">Catálogo de conceptos</p>
+    <h1>Bases de datos NoSQL</h1>
+    <p class="lead">Consulta definiciones y conceptos, desde MongoDB y CouchDB hasta replicación y consistencia.</p>
   </div>
-  <p class="hero-copy">Consulta conceptos, modelos y tendencias de las bases de datos modernas.</p>
-</section>
+  <a class="hero-library" href="{{ url_for('biblioteca') }}">
+    <span class="file-mark" aria-hidden="true"></span>
+    <strong>Biblioteca académica</strong>
+    <span>Estudios y publicaciones con PDF</span>
+  </a>
+</header>
 
 <form class="search-panel" method="get">
   <label class="search-field">
-    <span class="sr-only">Buscar por título</span>
-    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"></circle><path d="m16 16 4 4"></path></svg>
-    <input type="search" name="q" value="{{ query }}" placeholder="Buscar un concepto...">
+    <span>Buscar fichas</span>
+    <input type="search" name="q" value="{{ query }}" placeholder="Ej. MongoDB">
   </label>
   <label class="select-field">
-    <span class="sr-only">Categoría</span>
+    <span>Categoría</span>
     <select name="categoria">
       <option value="">Todas las categorías</option>
       {% for item in categorias %}
@@ -25,29 +29,26 @@
     </select>
   </label>
   <button class="button button-primary" type="submit">Buscar</button>
+  {% if query or categoria %}
+    <a class="button button-secondary" href="{{ url_for('index') }}">Limpiar filtros</a>
+  {% endif %}
 </form>
 
 <section class="catalog-section">
   <div class="section-heading">
-    <h2>Artículos</h2>
-    <span class="count">{{ articulos|length }} resultado{{ 's' if articulos|length != 1 else '' }}</span>
+    <h2>Fichas del catálogo</h2>
+    <span class="count">{{ articulos|length }} {{ 'ficha' if articulos|length == 1 else 'fichas' }}</span>
   </div>
 
   {% if articulos %}
   <div class="article-grid">
     {% for articulo in articulos %}
       <article class="article-card">
-        <div class="card-top">
-          <span class="category">{{ articulo.categoria }}</span>
-          <span class="arrow" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9"></path></svg>
-          </span>
-        </div>
+        <span class="category">{{ articulo.categoria }}</span>
         <h3><a href="{{ url_for('detalle', articulo_id=articulo._id | string) }}">{{ articulo.titulo }}</a></h3>
         <p>{{ articulo.resumen }}</p>
         <a class="read-link" href="{{ url_for('detalle', articulo_id=articulo._id | string) }}">
-          Leer artículo
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M14 7l5 5-5 5"></path></svg>
+          Leer ficha
         </a>
       </article>
     {% endfor %}

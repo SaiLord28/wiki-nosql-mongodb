@@ -1,0 +1,652 @@
+[
+  {
+    "_id": "crud-documental",
+    "idioma": "Inglés",
+    "titulo": "Performance evaluation for CRUD operations in asynchronously replicated document oriented database",
+    "autores": [
+      "Ciprian-Octavian Truică",
+      "Florin Rădulescu",
+      "Alexandru Boicea",
+      "Ion Bucur"
+    ],
+    "anio": 2018,
+    "tipo": "Prepublicación",
+    "fuente": "arXiv",
+    "fuente_url": "https://arxiv.org/abs/1806.04761",
+    "pdf_url": "https://arxiv.org/pdf/1806.04761",
+    "resumen": "Compara el rendimiento de operaciones CRUD con replicación asíncrona en MongoDB, CouchDB y Couchbase.",
+    "temas": [
+      "MongoDB",
+      "CouchDB",
+      "Base de datos documental",
+      "Replicacion"
+    ]
+  },
+  {
+    "_id": "xml-json",
+    "idioma": "Inglés",
+    "titulo": "The Forgotten Document-Oriented Database Management Systems: An Overview and Benchmark of Native XML DODBMSes in Comparison with JSON DODBMSes",
+    "autores": [
+      "Ciprian-Octavian Truică",
+      "Elena-Simona Apostol",
+      "Jérôme Darmont",
+      "Torben Bach Pedersen"
+    ],
+    "anio": 2021,
+    "tipo": "Prepublicación",
+    "fuente": "arXiv",
+    "fuente_url": "https://arxiv.org/abs/2102.02246",
+    "pdf_url": "https://arxiv.org/pdf/2102.02246",
+    "resumen": "Evalúa bases documentales nativas de XML y JSON e incluye MongoDB y CouchDB entre los sistemas comparados.",
+    "temas": [
+      "MongoDB",
+      "CouchDB",
+      "Base de datos documental",
+      "JSON"
+    ]
+  },
+  {
+    "_id": "mongo-raft",
+    "idioma": "Inglés",
+    "titulo": "Design and Analysis of a Logless Dynamic Reconfiguration Protocol",
+    "autores": [
+      "William Schultz",
+      "Siyuan Zhou",
+      "Ian Dardik",
+      "Stavros Tripakis"
+    ],
+    "anio": 2021,
+    "tipo": "Prepublicación",
+    "fuente": "arXiv",
+    "fuente_url": "https://arxiv.org/abs/2102.11960",
+    "pdf_url": "https://arxiv.org/pdf/2102.11960",
+    "resumen": "Presenta MongoRaftReconfig, un protocolo que cambia los miembros de un conjunto de réplicas de MongoDB sin usar el registro de operaciones para esos cambios.",
+    "temas": [
+      "MongoDB",
+      "Replicacion",
+      "Consistencia"
+    ]
+  },
+  {
+    "_id": "mongo-raft-formal",
+    "idioma": "Inglés",
+    "titulo": "Formal Verification of a Distributed Dynamic Reconfiguration Protocol",
+    "autores": [
+      "William Schultz",
+      "Ian Dardik",
+      "Stavros Tripakis"
+    ],
+    "anio": 2021,
+    "tipo": "Prepublicación",
+    "fuente": "arXiv",
+    "fuente_url": "https://arxiv.org/abs/2109.11987",
+    "pdf_url": "https://arxiv.org/pdf/2109.11987",
+    "resumen": "Explica la verificación formal con TLA+ de las propiedades de seguridad del protocolo de reconfiguración de MongoDB.",
+    "temas": [
+      "MongoDB",
+      "Replicacion",
+      "Consistencia"
+    ]
+  },
+  {
+    "_id": "cap",
+    "idioma": "Inglés",
+    "titulo": "Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
+    "autores": [
+      "Seth Gilbert",
+      "Nancy Lynch"
+    ],
+    "anio": 2002,
+    "tipo": "Artículo de revista",
+    "fuente": "Carnegie Mellon University",
+    "fuente_url": "https://doi.org/10.1145/564585.564601",
+    "pdf_url": "https://users.ece.cmu.edu/~adrian/731-sp04/readings/GL-cap.pdf",
+    "resumen": "Formaliza y demuestra la conjetura de Brewer sobre consistencia y disponibilidad durante particiones de red.",
+    "temas": [
+      "Teorema CAP",
+      "Consistencia",
+      "Base de datos distribuida"
+    ]
+  },
+  {
+    "_id": "dynamo",
+    "idioma": "Inglés",
+    "titulo": "Dynamo: Amazon’s Highly Available Key-value Store",
+    "autores": [
+      "Giuseppe DeCandia",
+      "Deniz Hastorun",
+      "Madan Jampani",
+      "Gunavardhan Kakulapati",
+      "Avinash Lakshman",
+      "Alex Pilchin",
+      "Swaminathan Sivasubramanian",
+      "Peter Vosshall",
+      "Werner Vogels"
+    ],
+    "anio": 2007,
+    "tipo": "Artículo de conferencia",
+    "fuente": "Amazon Science",
+    "fuente_url": "https://www.amazon.science/publications/dynamo-amazons-highly-available-key-value-store",
+    "pdf_url": "https://cdn.amazon.science/ac/1d/eb50c4064c538c8ac440ce6a1d91/dynamo-amazons-highly-available-key-value-store.pdf",
+    "resumen": "Describe el almacén clave-valor de Amazon y cómo combina particionamiento, replicación y control de versiones.",
+    "temas": [
+      "Base de datos clave-valor",
+      "Replicacion",
+      "Consistencia"
+    ]
+  },
+  {
+    "_id": "dynamodb",
+    "idioma": "Inglés",
+    "titulo": "Amazon DynamoDB: A Scalable, Predictably Performant, and Fully Managed NoSQL Database Service",
+    "autores": [
+      "Mostafa Elhemali",
+      "Niall Gallagher",
+      "Nicholas Gordon",
+      "Joseph Idziorek",
+      "Richard Krog",
+      "Colin Lazier",
+      "Erben Mo",
+      "Akhilesh Mritunjai",
+      "Somasundaram Perianayagam",
+      "Tim Rath",
+      "Swami Sivasubramanian",
+      "James Christopher Sorenson III",
+      "Sroaj Sosothikul",
+      "Doug Terry",
+      "Akshat Vig"
+    ],
+    "anio": 2022,
+    "tipo": "Artículo de conferencia",
+    "fuente": "USENIX",
+    "fuente_url": "https://www.usenix.org/conference/atc22/presentation/elhemali",
+    "pdf_url": "https://www.usenix.org/system/files/atc22-elhemali.pdf",
+    "resumen": "Expone la arquitectura de DynamoDB y los mecanismos con los que el servicio intenta mantener un rendimiento predecible a gran escala.",
+    "temas": [
+      "Amazon DynamoDB",
+      "Base de datos clave-valor",
+      "NoSQL"
+    ]
+  },
+  {
+    "_id": "bigtable",
+    "idioma": "Inglés",
+    "titulo": "Bigtable: A Distributed Storage System for Structured Data",
+    "autores": [
+      "Fay Chang",
+      "Jeffrey Dean",
+      "Sanjay Ghemawat",
+      "Wilson C. Hsieh",
+      "Deborah A. Wallach",
+      "Mike Burrows",
+      "Tushar Chandra",
+      "Andrew Fikes",
+      "Robert E. Gruber"
+    ],
+    "anio": 2006,
+    "tipo": "Artículo de conferencia",
+    "fuente": "Google Research",
+    "fuente_url": "https://research.google/pubs/bigtable-a-distributed-storage-system-for-structured-data/",
+    "pdf_url": "https://www.usenix.org/legacy/events/osdi06/tech/chang/chang.pdf",
+    "resumen": "Describe el diseño de Bigtable, incluido su modelo de datos y la división de tablas para repartir la carga entre servidores.",
+    "temas": [
+      "BigTable",
+      "Apache HBase",
+      "Fragmentacion",
+      "Base de datos distribuida"
+    ]
+  },
+  {
+    "_id": "mapreduce",
+    "idioma": "Inglés",
+    "titulo": "MapReduce: Simplified Data Processing on Large Clusters",
+    "autores": [
+      "Jeffrey Dean",
+      "Sanjay Ghemawat"
+    ],
+    "anio": 2004,
+    "tipo": "Artículo de conferencia",
+    "fuente": "Google Research",
+    "fuente_url": "https://research.google/pubs/mapreduce-simplified-data-processing-on-large-clusters/",
+    "pdf_url": "https://www.usenix.org/legacy/events/osdi04/tech/full_papers/dean/dean.pdf",
+    "resumen": "Presenta un modelo de programación para repartir el procesamiento por lotes y recuperarse de fallos de los trabajadores.",
+    "temas": [
+      "MapReduce",
+      "Apache Hadoop"
+    ]
+  },
+  {
+    "_id": "raft",
+    "idioma": "Inglés",
+    "titulo": "In Search of an Understandable Consensus Algorithm",
+    "autores": [
+      "Diego Ongaro",
+      "John Ousterhout"
+    ],
+    "anio": 2014,
+    "tipo": "Artículo de conferencia",
+    "fuente": "USENIX",
+    "fuente_url": "https://www.usenix.org/conference/atc14/technical-sessions/presentation/ongaro",
+    "pdf_url": "https://www.usenix.org/system/files/conference/atc14/atc14-paper-ongaro.pdf",
+    "resumen": "Presenta Raft y explica cómo la elección de líder y la replicación del registro permiten mantener un estado compartido.",
+    "temas": [
+      "Replicacion",
+      "Consistencia",
+      "Base de datos distribuida"
+    ]
+  },
+  {
+    "_id": "nosql-utilidad",
+    "titulo": "Utilidad y funcionamiento de las bases de datos NoSQL",
+    "autores": [
+      "Alexander Castro Romero",
+      "Juan Sebastián González Sanabria",
+      "Mauro Callejas Cuervo"
+    ],
+    "anio": 2012,
+    "tipo": "Artículo de revista",
+    "fuente": "Revista Facultad de Ingeniería (UPTC)",
+    "fuente_url": "https://revistas.uptc.edu.co/index.php/ingenieria/article/view/2115",
+    "pdf_url": "https://revistas.uptc.edu.co/index.php/ingenieria/article/download/2115/2078/2680",
+    "resumen": "Introduce las familias de bases NoSQL, describe sus características y examina cómo pueden convivir con sistemas relacionales.",
+    "temas": [
+      "NoSQL",
+      "Base de datos relacional",
+      "Base de datos documental",
+      "Base de datos clave-valor",
+      "Base de datos orientada a grafos"
+    ],
+    "idioma": "Español"
+  },
+  {
+    "_id": "mongodb-couchdb-es",
+    "titulo": "Análisis de desempeño entre MongoDB y CouchDB utilizando norma ISO/IEC 25000",
+    "autores": [
+      "Miryan Estela Narváez",
+      "Pablo Ronny Calapucha Grefa",
+      "Marco Vinicio Tarco Caisa",
+      "Pamela Alexandra Buñay Guisñan"
+    ],
+    "anio": 2020,
+    "tipo": "Artículo de revista",
+    "fuente": "Revista Perspectivas (ESPOCH)",
+    "fuente_url": "https://perspectivas.espoch.edu.ec/RCP_ESPOCH/es/article/view/78",
+    "pdf_url": "https://perspectivas.espoch.edu.ec/RCP_ESPOCH/article/download/78/88/187",
+    "resumen": "Compara MongoDB y CouchDB mediante pruebas de rendimiento y mediciones del consumo de recursos.",
+    "temas": [
+      "MongoDB",
+      "CouchDB",
+      "Base de datos documental",
+      "NoSQL"
+    ],
+    "idioma": "Español"
+  },
+  {
+    "_id": "mongodb-cassandra-es",
+    "titulo": "Análisis comparativo entre bases de datos NoSQL, MongoDB y Cassandra",
+    "autores": [
+      "Jonathan Fernando Romano"
+    ],
+    "anio": 2025,
+    "tipo": "Trabajo de especialización",
+    "fuente": "Universidad Nacional de La Plata",
+    "fuente_url": "https://sedici.unlp.edu.ar/handle/10915/177999",
+    "pdf_url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/177999/Documento_completo.pdf?isAllowed=y&sequence=1",
+    "resumen": "Compara MongoDB y Cassandra mediante cargas de trabajo de YCSB y analiza el rendimiento de cada sistema.",
+    "temas": [
+      "MongoDB",
+      "Apache Cassandra",
+      "NoSQL"
+    ],
+    "idioma": "Español"
+  },
+  {
+    "_id": "mysql-couchdb-es",
+    "titulo": "MySQL y Apache CouchDB: análisis comparativo de sistemas de gestión de bases de datos relacionales y NoSQL",
+    "autores": [
+      "Andrés Camilo Vivas-Baquero",
+      "Laura Natalia Perilla-Quintero"
+    ],
+    "anio": 2026,
+    "tipo": "Artículo de revista",
+    "fuente": "Revista de la Escuela Colombiana de Ingeniería",
+    "fuente_url": "https://revistas.escuelaing.edu.co/index.php/reci/article/view/331",
+    "pdf_url": "https://revistas.escuelaing.edu.co/index.php/reci/article/download/331/179",
+    "resumen": "Compara MySQL y CouchDB en transacciones, distribución de datos y sincronización sin conexión.",
+    "temas": [
+      "CouchDB",
+      "Base de datos relacional",
+      "NoSQL",
+      "ACID",
+      "Consistencia"
+    ],
+    "idioma": "Español"
+  },
+  {
+    "_id": "comparacion-grafos",
+    "titulo": "Un estudio comparativo de Bases de Datos NoSQL Orientadas a Grafos",
+    "autores": [
+      "Manuel Martínez",
+      "Federico Mozzon Corporaal",
+      "Luciano Marrero",
+      "Verena Macarena Olsowy",
+      "Pablo Javier Thomas"
+    ],
+    "anio": 2024,
+    "tipo": "Artículo de conferencia",
+    "fuente": "SEDICI (UNLP)",
+    "fuente_url": "https://sedici.unlp.edu.ar/handle/10915/176463",
+    "pdf_url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/176463/Documento_completo.pdf-PDFA.pdf?isAllowed=y&sequence=1",
+    "resumen": "Compara motores orientados a grafos mediante pruebas de rendimiento.",
+    "temas": [
+      "Base de datos orientada a grafos",
+      "NoSQL"
+    ],
+    "idioma": "Español"
+  },
+  {
+    "_id": "performance-nosql-relacional",
+    "titulo": "Análisis de performance en Bases de Datos NoSQL y Bases de Datos Relacionales",
+    "autores": [
+      "Luciano Marrero",
+      "Verena Olsowy",
+      "Fernando Tesone",
+      "Pablo Javier Thomas",
+      "Lisandro Nahuel Delía",
+      "Patricia Mabel Pesado"
+    ],
+    "anio": 2020,
+    "tipo": "Artículo de conferencia",
+    "fuente": "CACIC · SEDICI",
+    "fuente_url": "https://sedici.unlp.edu.ar/handle/10915/114202",
+    "pdf_url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/114202/Documento_completo.pdf-PDFA.pdf?isAllowed=y&sequence=1",
+    "resumen": "Estudia el rendimiento de sistemas NoSQL y relacionales en pruebas comparativas.",
+    "temas": [
+      "NoSQL",
+      "Base de datos relacional"
+    ],
+    "idioma": "Español"
+  },
+  {
+    "_id": "mysql-mongodb-azuay",
+    "titulo": "Análisis de rendimiento entre la base de datos relacional: MySQL y una base de datos no relacional: MongoDB",
+    "autores": [
+      "César Augusto Vele Zhingri"
+    ],
+    "anio": 2016,
+    "tipo": "Trabajo de grado",
+    "fuente": "Universidad del Azuay",
+    "fuente_url": "https://dspace.uazuay.edu.ec/handle/datos/5319",
+    "pdf_url": "https://dspace.uazuay.edu.ec/bitstream/datos/5319/1/11698.pdf",
+    "resumen": "Evalúa el rendimiento de MySQL y MongoDB mediante escenarios de prueba.",
+    "temas": [
+      "MongoDB",
+      "Base de datos relacional"
+    ],
+    "idioma": "Español"
+  },
+  {
+    "_id": "grafos-tia",
+    "titulo": "Bases de datos orientadas a grafos",
+    "autores": [
+      "Claudia Pinilla",
+      "Mauricio Bello",
+      "Cristian Peña"
+    ],
+    "anio": 2017,
+    "tipo": "Artículo de revista",
+    "fuente": "Revista Tecnología, Investigación y Academia",
+    "fuente_url": "https://revistas.udistrital.edu.co/index.php/tia/article/view/8769",
+    "pdf_url": "https://revistas.udistrital.edu.co/index.php/tia/article/download/8769/pdf",
+    "resumen": "Introduce el modelado con grafos, lo compara con el modelo relacional y presenta un caso de uso en Scrum.",
+    "temas": [
+      "Base de datos orientada a grafos",
+      "Teoría de grafos",
+      "NoSQL"
+    ],
+    "idioma": "Español"
+  },
+  {
+    "_id": "nosql-tolerancia-fallos",
+    "titulo": "Análisis e implementación de soluciones con base de datos NoSQL para el manejo de Big Data, aplicando técnicas de escalabilidad y tolerancia a fallos",
+    "autores": [
+      "Fabiola Jacqueline Sigcho González"
+    ],
+    "anio": 2017,
+    "tipo": "Trabajo de grado",
+    "fuente": "Universidad Técnica Particular de Loja",
+    "fuente_url": "https://dspace.utpl.edu.ec/handle/20.500.11962/20658",
+    "pdf_url": "https://dspace.utpl.edu.ec/bitstream/20.500.11962/20658/1/Sigcho%20Gonz%C3%A1lez,%20Fabiola%20Jacqueline.pdf",
+    "resumen": "Implementa soluciones NoSQL para grandes volúmenes de datos y analiza su escalabilidad y tolerancia a fallos.",
+    "temas": [
+      "NoSQL",
+      "Base de datos distribuida",
+      "Replicacion"
+    ],
+    "idioma": "Español"
+  },
+  {
+    "_id": "prototipo-cmmi-nosql",
+    "titulo": "Desarrollo de un prototipo web que soporte la implementación del modelo CMMI-DEV nivel 3 usando un modelo de persistencia NoSQL",
+    "autores": [
+      "Rafael Guillermo Malagón Chacón",
+      "Edwin Gerardo Páez Corredor"
+    ],
+    "anio": 2018,
+    "tipo": "Trabajo de grado",
+    "fuente": "Universidad Distrital Francisco José de Caldas",
+    "fuente_url": "https://repository.udistrital.edu.co/items/c7424202-f198-4a5b-80f3-dea114889d66",
+    "pdf_url": "https://repository.udistrital.edu.co/bitstreams/acd38df5-0cf1-453e-b2fb-46e666bba5fa/download",
+    "resumen": "Describe una aplicación web con persistencia NoSQL para organizar la documentación de procesos de desarrollo de software.",
+    "temas": [
+      "NoSQL"
+    ],
+    "idioma": "Español"
+  },
+  {
+    "_id": "introduccion-neo4j",
+    "titulo": "Introducción a las Bases de Datos de Grafos: Experiencias en Neo4j",
+    "autores": [
+      "Cristina Vera",
+      "Silvina Migani"
+    ],
+    "anio": 2019,
+    "tipo": "Artículo de conferencia",
+    "fuente": "WICC · SEDICI",
+    "fuente_url": "https://sedici.unlp.edu.ar/handle/10915/77019",
+    "pdf_url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/77019/Documento_completo.pdf-PDFA.pdf?isAllowed=y&sequence=1",
+    "resumen": "Introduce el modelo de grafos a través de experiencias de modelado y consulta con Neo4j.",
+    "temas": [
+      "Base de datos orientada a grafos",
+      "Teoría de grafos",
+      "NoSQL"
+    ],
+    "idioma": "Español"
+  },
+  {
+    "_id": "diseno-nosql-estudio",
+    "titulo": "Un estudio de procesos de diseño de bases de datos NoSQL",
+    "autores": [
+      "Verena Macarena Olsowy"
+    ],
+    "anio": 2023,
+    "tipo": "Trabajo de grado",
+    "fuente": "Universidad Nacional de La Plata",
+    "fuente_url": "https://sedici.unlp.edu.ar/handle/10915/159625",
+    "pdf_url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/159625/Documento_completo.pdf-PDFA.pdf?isAllowed=y&sequence=1",
+    "resumen": "Revisa los procesos de diseño para bases de datos NoSQL y su relación con el diseño relacional.",
+    "temas": [
+      "NoSQL",
+      "Base de datos documental",
+      "Base de datos relacional"
+    ],
+    "idioma": "Español"
+  },
+  {
+    "_id": "modelos-nosql",
+    "titulo": "NoSQL: modelos de datos y sistemas de gestión de bases de datos",
+    "autores": [
+      "Silvina Migani",
+      "Cristina Vera",
+      "María Inés Lund"
+    ],
+    "anio": 2018,
+    "tipo": "Artículo de conferencia",
+    "fuente": "WICC · SEDICI",
+    "fuente_url": "https://sedici.unlp.edu.ar/handle/10915/67258",
+    "pdf_url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/67258/Documento_completo.pdf-PDFA.pdf?isAllowed=y&sequence=1",
+    "resumen": "Presenta diferentes modelos de datos NoSQL y los sistemas de gestión que los implementan.",
+    "temas": [
+      "NoSQL",
+      "Base de datos documental",
+      "Base de datos clave-valor",
+      "Base de datos orientada a grafos"
+    ],
+    "idioma": "Español"
+  },
+  {
+    "_id": "patrones-alta-disponibilidad",
+    "titulo": "Bases de Datos NoSQL: escalabilidad y alta disponibilidad a través de patrones de diseño",
+    "autores": [
+      "Matías Javier Antiñanco"
+    ],
+    "anio": 2014,
+    "tipo": "Trabajo de especialización",
+    "fuente": "Universidad Nacional de La Plata",
+    "fuente_url": "https://sedici.unlp.edu.ar/handle/10915/36338",
+    "pdf_url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/36338/Documento_completo.pdf?isAllowed=y&sequence=5",
+    "resumen": "Estudia patrones de diseño para lograr escalabilidad y disponibilidad en bases de datos NoSQL.",
+    "temas": [
+      "NoSQL",
+      "Base de datos distribuida",
+      "Replicacion"
+    ],
+    "idioma": "Español"
+  },
+  {
+    "_id": "nosql-aplicaciones-moviles",
+    "titulo": "Aspectos de ingeniería de software y bases de datos NoSQL para el desarrollo de sistemas de software y aplicaciones para dispositivos móviles",
+    "autores": [
+      "Luciano Marrero",
+      "Pablo Javier Thomas",
+      "Verena Macarena Olsowy",
+      "Leonardo César Corbalán",
+      "Juan Francisco Fernández Sosa",
+      "Fernando Tesone",
+      "Rodolfo Alfredo Bertone",
+      "Eduardo Javier Ibañez",
+      "Patricia Mabel Pesado"
+    ],
+    "anio": 2026,
+    "tipo": "Artículo de conferencia",
+    "fuente": "SEDICI (UNLP)",
+    "fuente_url": "https://sedici.unlp.edu.ar/handle/10915/195944",
+    "pdf_url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/195944/Documento_completo.pdf-PDFA.pdf?isAllowed=y&sequence=1",
+    "resumen": "Presenta líneas de investigación sobre diseño de software, persistencia NoSQL y aplicaciones móviles.",
+    "temas": [
+      "NoSQL"
+    ],
+    "idioma": "Español"
+  },
+  {
+    "_id": "mongodb-arangodb",
+    "titulo": "Una comparación de rendimiento entre bases de datos NoSQL: MongoDB y ArangoDB",
+    "autores": [
+      "Marlen Treviño-Villalobos",
+      "Leonardo Víquez-Acuña",
+      "Rocío Quirós-Oviedo",
+      "Gaudy Esquivel-Vega"
+    ],
+    "anio": 2019,
+    "tipo": "Artículo de revista",
+    "fuente": "Tecnología en Marcha",
+    "fuente_url": "https://revistas.tec.ac.cr/index.php/tec_marcha/article/view/4223",
+    "pdf_url": "https://revistas.tec.ac.cr/index.php/tec_marcha/article/download/4223/3904/",
+    "resumen": "Compara el rendimiento de MongoDB y ArangoDB con operaciones sobre datos documentales.",
+    "temas": [
+      "MongoDB",
+      "Base de datos documental",
+      "NoSQL"
+    ],
+    "idioma": "Español"
+  },
+  {
+    "_id": "aplicacion-diseno-nosql",
+    "titulo": "Aplicación de procesos de diseño de bases de datos NoSQL",
+    "autores": [
+      "Luciano Marrero",
+      "Verena Macarena Olsowy",
+      "Fernando Tesone",
+      "Pablo Javier Thomas",
+      "Patricia Mabel Pesado"
+    ],
+    "anio": 2023,
+    "tipo": "Artículo de conferencia",
+    "fuente": "CACIC · SEDICI",
+    "fuente_url": "https://sedici.unlp.edu.ar/handle/10915/164888",
+    "pdf_url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/164888/Documento_completo.pdf-PDFA.pdf?isAllowed=y&sequence=1",
+    "resumen": "Aplica enfoques de diseño de bases NoSQL y examina su uso en casos prácticos.",
+    "temas": [
+      "NoSQL",
+      "Base de datos documental"
+    ],
+    "idioma": "Español"
+  },
+  {
+    "_id": "interrelacion-documentos",
+    "titulo": "Diseño de bases de datos basadas en documento: modelo de interrelación de documentos",
+    "autores": [
+      "Gerardo Rossel",
+      "Andrea Manna"
+    ],
+    "anio": 2016,
+    "tipo": "Artículo de conferencia",
+    "fuente": "CACIC · SEDICI",
+    "fuente_url": "https://sedici.unlp.edu.ar/handle/10915/56746",
+    "pdf_url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/56746/Documento_completo.pdf-PDFA.pdf?isAllowed=y&sequence=1",
+    "resumen": "Propone un modelo para representar relaciones entre documentos durante el diseño de bases documentales.",
+    "temas": [
+      "Base de datos documental",
+      "NoSQL"
+    ],
+    "idioma": "Español"
+  },
+  {
+    "_id": "domex-mapreduce",
+    "titulo": "DOMEX: Ambiente distribuido web para la ejecución de jobs MapReduce",
+    "autores": [
+      "David Scoffield",
+      "Valentín Giorgetti"
+    ],
+    "anio": 2024,
+    "tipo": "Trabajo de grado",
+    "fuente": "Universidad Nacional de La Plata",
+    "fuente_url": "https://sedici.unlp.edu.ar/handle/10915/172634",
+    "pdf_url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/172634/Documento_completo.pdf-PDFA.pdf?isAllowed=y&sequence=1",
+    "resumen": "Describe un entorno web distribuido para configurar y ejecutar tareas de procesamiento con MapReduce.",
+    "temas": [
+      "MapReduce",
+      "Base de datos distribuida"
+    ],
+    "idioma": "Español"
+  },
+  {
+    "_id": "mongodb-arquitecturas",
+    "titulo": "Estudio de rendimiento en MongoDB sobre arquitecturas centralizadas y distribuidas",
+    "autores": [
+      "Pablo José Soldi"
+    ],
+    "anio": 2017,
+    "tipo": "Trabajo de grado",
+    "fuente": "Universidad Nacional de La Plata",
+    "fuente_url": "https://sedici.unlp.edu.ar/handle/10915/72127",
+    "pdf_url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/72127/Documento_completo.pdf-PDFA.pdf?isAllowed=y&sequence=1",
+    "resumen": "Compara el comportamiento de MongoDB en arquitecturas centralizadas y distribuidas.",
+    "temas": [
+      "MongoDB",
+      "Base de datos distribuida",
+      "Replicacion"
+    ],
+    "idioma": "Español"
+  }
+]

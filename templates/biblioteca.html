@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}Biblioteca académica · Wiki NoSQL{% endblock %}
+{% block content %}
+<header class="hero hero-biblioteca">
+  <div class="hero-main">
+    <h1>Biblioteca académica</h1>
+    <p class="lead">Encuentra artículos y trabajos de investigación con acceso al PDF original.</p>
+  </div>
+  <a class="hero-library" href="{{ url_for('biblioteca', idioma='Español') }}">
+    <span class="file-mark" aria-hidden="true"></span>
+    <strong>PDF en español</strong>
+    <span>Ver publicaciones en español</span>
+  </a>
+</header>
+
+<form class="biblioteca-filtros" method="get" action="{{ url_for('biblioteca') }}">
+  <label>Buscar
+    <input type="search" name="q" value="{{ query }}" placeholder="Título, autor o tema">
+  </label>
+  {% for campo, etiqueta in [('tema', 'Tema'), ('anio', 'Año'), ('tipo', 'Tipo de publicación'), ('idioma', 'Idioma del PDF')] %}
+    <label>{{ etiqueta }}
+      <select name="{{ campo }}">
+        <option value="">Cualquiera</option>
+        {% for opcion in opciones[campo] %}
+          <option value="{{ opcion }}" {% if filtros[campo] == opcion | string %}selected{% endif %}>{{ opcion }}</option>
+        {% endfor %}
+      </select>
+    </label>
+  {% endfor %}
+  <button class="button button-primary" type="submit">Buscar</button>
+  {% if query or filtros.values() | select | list %}
+    <a class="button button-secondary" href="{{ url_for('biblioteca') }}">Limpiar filtros</a>
+  {% endif %}
+</form>
+
+<section class="catalog-section">
+  <div class="section-heading">
+    <h2>Publicaciones</h2>
+    <span class="count">{{ publicaciones | length }} {{ 'resultado' if publicaciones | length == 1 else 'resultados' }}</span>
+  </div>
+{% if publicaciones %}
+  {% include "_publicaciones.html" %}
+{% else %}
+  <div class="empty-state">
+    <h3>No encontramos publicaciones</h3>
+    <p>Prueba con otro término o ajusta los filtros.</p>
+  </div>
+{% endif %}
+</section>
+{% endblock %}

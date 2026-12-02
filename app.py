@@ -1,4 +1,5 @@
 import os
+import re
 from datetime import datetime, timezone
 from functools import wraps
 
@@ -18,6 +19,7 @@ MONGO_DB = os.getenv("MONGO_DB", "wiki_nosql")
 mongo_client = MongoClient(MONGO_URI, serverSelectionTimeoutMS=2000)
 mongo_db = mongo_client[MONGO_DB]
 articulos = mongo_db.articulos
+publicaciones = mongo_db.publicaciones
 
 
 def mongo_required(view):
@@ -104,7 +106,38 @@ def detalle(articulo_id):
             title="Artículo no encontrado",
             message="El artículo solicitado no existe o fue eliminado.",
         ), 404
-    return render_template("detalle.html", articulo=articulo)
+    relacionadas = list(publicaciones.find({"temas": articulo["titulo"]}).sort("anio", -1))
+    return render_template("detalle.html", articulo=articulo, publicaciones=relacionadas)
+
+
+@app.route("/biblioteca")
+@mongo_required
+def biblioteca():
+    campos = {"tema": "temas", "anio": "anio", "tipo": "tipo", "idioma": "idioma"}
+    filtros_activos = {campo: request.args.get(campo, "").strip() for campo in campos}
+    filtros = {}
+    for campo, campo_db in campos.items():
+        valor = filtros_activos[campo]
+        if valor:
+            filtros[campo_db] = int(valor) if campo == "anio" and re.fullmatch(r"[0-9]{4}", valor) else valor
+
+    query = request.args.get("q", "").strip()
+    if query:
+        patron = {"$regex": re.escape(query), "$options": "i"}
+        filtros["$or"] = [{campo: patron} for campo in ("titulo", "autores", "resumen", "temas")]
+
+    return render_template(
+        "biblioteca.html",
+        publicaciones=list(publicaciones.find(filtros).sort([("anio", -1), ("titulo", ASCENDING)])),
+        opciones={
+            "tema": sorted(publicaciones.distinct("temas")),
+            "anio": sorted(publicaciones.distinct("anio"), reverse=True),
+            "tipo": sorted(publicaciones.distinct("tipo")),
+            "idioma": sorted(publicaciones.distinct("idioma")),
+        },
+        filtros=filtros_activos,
+        query=query,
+    )
 
 
 @app.route("/articulos/<articulo_id>/editar", methods=["GET", "POST"])
